@@ -43,8 +43,8 @@ Desarrollador full stack en transición hacia **pentesting de aplicaciones web y
 ## 📊 GitHub
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats-dt9wfzwno-blackpist0l.vercel.app/api?username=bl4ckpist0l&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117" alt="stats" />
-  <img height="165" src="https://github-readme-stats-dt9wfzwno-blackpist0l.vercel.app/api/top-langs/?username=bl4ckpist0l&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117" alt="lenguajes" />
+  <img height="165" src="https://github-readme-stats-self-nine-96.vercel.app/api?username=bl4ckpist0l&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117" alt="stats" />
+  <img height="165" src="https://github-readme-stats-self-nine-96.vercel.app/api/top-langs/?username=bl4ckpist0l&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117" alt="lenguajes" />
 </p>
 
 <br/>
